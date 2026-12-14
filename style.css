@@ -22,12 +22,100 @@ h1 {
   font-weight: 400;
   font-style: normal;
   font-size: 50px;
+  color: #293A2B;
+  padding-top: 50px;
 }
 
 h2 {
     font-family: "Oswald", sans-serif;
+    color: #A32D24;
 }
 
 h3 {
     font-family: "IBM Plex Mono", monospace;
+    color: black;
+}
+
+
+body {
+    background-color: #F1E8D2;
+    text-align: center;
+}
+
+
+h4 {
+    font-family: "Oswald", sans-serif;
+    color: black;
+    text-align: left;
+    margin-left: 60px;
+    margin-top: 100px;
+}
+
+p {
+    font-family: "Special Elite", system-ui;
+    color: #293A2B;
+    text-align: left;
+    margin-left: 60px;
+}
+
+.mission-header {
+    font-family: "Oswald", sans-serif;
+    color: black;
+    text-align: left;
+    margin-left: 60px;
+    margin-top: 10px;
+}
+
+.hpublic-advisory {
+    font-family: "Oswald", sans-serif;
+    color: #A32D24;
+    text-align: left;
+    margin-left: 60px;
+    margin-top: 10px;
+}
+
+.public-advisory {
+    font-family: "Special Elite", system-ui;
+    color: #293A2B;
+    text-align: left;
+    margin-left: 60px;
+    text-decoration: underline;
+}
+
+footer {
+    font-family: "IBM Plex Mono", monospace;
+    color: black;
+    margin-top: 100px;
+}
+
+nav {
+    background-color: #293A2B;
+    padding: 16px;
+    gap: 50px;
+    display:flex;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+a {
+    color: #F1E8D2;
+    text-decoration: none;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.seal {
+    width: 140px;
+    height: 140px;
 }
