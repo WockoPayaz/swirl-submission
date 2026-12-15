@@ -219,3 +219,29 @@ a:hover {
     color: #F1E8D2;
     translate: 0px -10px;
 }
+
+.missions {
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px dashed #293A2B;
+}
+
+.missions th {
+    background-color: #293A2B;
+    color: #F1E8D2;
+    padding: 15px;
+}
+
+.missions td {
+    border: 1px solid #293A2B;
+    padding: 15px;
+}
+
+li {
+    text-align: left;
+}
+
+.reasons {
+    text-align: left;
+    margin-top: 50px;
+}
